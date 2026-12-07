@@ -27,4 +27,4 @@ Each list follows [coawp.com](https://coawp.com/?utm_source=github&utm_medium=re
 If a list helps, star it so you can find it again and other students can find it too.
 
 > [!TIP]
-> Filter by major, city and term on **[coawp.com](https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=profile)**, and get new roles by email every morning.
+> Filter by major, city and term on **[coawp.com](https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=profile)**, and get new roles by email every morning. Or **[add coawp to Claude](https://coawp.com/claude?from=github-profile)** and it can check for new roles that fit you every morning.
